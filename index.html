@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Abhay Panday - IT Recruiter & Talent Acquisition Specialist Portfolio. Expert in technical recruitment, developer sourcing, ATS management, and end-to-end People Ops.">
+    <meta name="author" content="Abhay Panday">
+    <meta name="keywords" content="IT Recruiter, Talent Acquisition Specialist, Technical Sourcing, Candidate Experience, Bengaluru Recruiter, ExamRoom.AI, ATS Recruitment">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://abhaypanday.github.io/">
+    <meta property="og:title" content="Abhay Panday | IT Recruiter & Talent Acquisition Specialist">
+    <meta property="og:description" content="Results-driven Technical Recruiter specializing in sourcing and placing top-tier software engineering, data, and infrastructure professionals.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600"> <!-- recruiter placeholder -->
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Abhay Panday | IT Recruiter & Talent Acquisition Specialist">
+    <meta property="twitter:description" content="Results-driven Technical Recruiter specializing in sourcing top-tier software engineering talent.">
+
+    <title>Abhay Panday | IT Recruiter & Talent Acquisition Specialist</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome v6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="dark-theme">
+    <!-- Ambient Background Gradients -->
+    <div class="ambient-glow glow-1" id="glow1"></div>
+    <div class="ambient-glow glow-2" id="glow2"></div>
+
+    <!-- Floating Navigation Header -->
+    <header class="navbar-header" id="mainHeader">
+        <div class="navbar-container">
+            <a href="#hero" class="nav-logo" id="navLogo">
+                <span class="logo-symbol">&lt;AP/&gt;</span>
+                <span class="logo-text">Abhay Panday</span>
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active" id="linkHero">Home</a>
+                <a href="#about" class="nav-link" id="linkAbout">About</a>
+                <a href="#experience" class="nav-link" id="linkExperience">Experience</a>
+                <a href="#toolkit" class="nav-link" id="linkToolkit">Recruiter's Toolkit</a>
+                <a href="#skills" class="nav-link" id="linkSkills">Skills</a>
+                <a href="#contact" class="nav-link contact-btn-nav" id="linkContact">Get In Touch</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">
+                    <i class="fa-solid fa-moon moon-icon" id="moonIcon"></i>
+                    <i class="fa-solid fa-sun sun-icon" id="sunIcon"></i>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Open navigation menu">
+                    <span class="bar bar-1"></span>
+                    <span class="bar bar-2"></span>
+                    <span class="bar bar-3"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <nav class="drawer-menu">
+            <a href="#hero" class="drawer-link" id="drawerLinkHero">Home</a>
+            <a href="#about" class="drawer-link" id="drawerLinkAbout">About</a>
+            <a href="#experience" class="drawer-link" id="drawerLinkExperience">Experience</a>
+            <a href="#toolkit" class="drawer-link" id="drawerLinkToolkit">Recruiter's Toolkit</a>
+            <a href="#skills" class="drawer-link" id="drawerLinkSkills">Skills</a>
+            <a href="#contact" class="drawer-link drawer-contact-btn" id="drawerLinkContact">Get In Touch</a>
+        </nav>
+    </div>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="section-container hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge reveal-fade-in"><i class="fa-solid fa-circle-nodes"></i> Talent Acquisition Specialist</span>
+                    <h1 class="hero-title reveal-fade-in">
+                        Bridging Top Tech Talent with <span class="gradient-text">High-Impact</span> Roles
+                    </h1>
+                    <p class="hero-subtitle reveal-fade-in">
+                        I am <span class="highlight-name">Abhay Panday</span>, an IT Recruiter specialized in technical sourcing, pipeline engineering, and candidate negotiation. I help companies scale high-performing software development, data, and infrastructure teams.
+                    </p>
+                    
+                    <div class="typewriter-container reveal-fade-in">
+                        <span class="typewriter-static">Specialized in: </span>
+                        <span class="typewriter-dynamic" id="typewriterText"></span><span class="typewriter-cursor">|</span>
+                    </div>
+
+                    <div class="hero-ctas reveal-fade-in">
+                        <a href="#contact" class="btn btn-primary" id="heroContactBtn">
+                            <i class="fa-solid fa-paper-plane"></i> Let's Hire Together
+                        </a>
+                        <a href="assets/Abhay_Panday_IT_Recruiter_Resume.docx" class="btn btn-secondary" id="heroResumeBtn" download>
+                            <i class="fa-solid fa-cloud-arrow-down"></i> Download Resume
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal-fade-in">
+                    <!-- Glassmorphic Dashboard Showcase -->
+                    <div class="dashboard-card glass-card">
+                        <div class="card-header-bar">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="card-header-title">abhay_talent_pipeline_db</span>
+                        </div>
+                        <div class="card-body">
+                            <!-- Sourcing Pipeline Metric 1 -->
+                            <div class="metric-item">
+                                <div class="metric-info">
+                                    <span class="metric-label"><i class="fa-solid fa-stopwatch metric-icon-green"></i> Sourcing & Time-To-Fill Speed</span>
+                                    <span class="metric-value">-25%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-bar glow-emerald" style="width: 85%;"></div>
+                                </div>
+                                <span class="metric-caption">Successfully accelerated hiring sprints by 25% over standard SLAs.</span>
+                            </div>
+
+                            <!-- Conversion Metric 2 -->
+                            <div class="metric-item">
+                                <div class="metric-info">
+                                    <span class="metric-label"><i class="fa-solid fa-circle-check metric-icon-blue"></i> Offer Acceptance Rate</span>
+                                    <span class="metric-value">92%</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-bar glow-indigo" style="width: 92%;"></div>
+                                </div>
+                                <span class="metric-caption">Adept compensation structuring & candidate engagement.</span>
+                            </div>
+
+                            <!-- Lead Metric 3 -->
+                            <div class="metric-item">
+                                <div class="metric-info">
+                                    <span class="metric-label"><i class="fa-solid fa-people-group metric-icon-purple"></i> Active Developer Sourced</span>
+                                    <span class="metric-value">500+</span>
+                                </div>
+                                <div class="progress-track">
+                                    <div class="progress-bar glow-violet" style="width: 78%;"></div>
+                                </div>
+                                <span class="metric-caption">Active B2B pipeline, CRM management & headhunting.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me section">
+                <i class="fa-solid fa-chevron-down bouncing"></i>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Professional Identity</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">A results-driven Recruiter combining recruitment operations with high-conversion business development strategies.</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text-content glass-card">
+                        <h3>Hi, I'm Abhay.</h3>
+                        <p class="paragraph-lead">
+                            I am a Bengaluru-based **IT Recruiter & Talent Acquisition Specialist** with deep, hands-on experience driving end-to-end developer hiring pipelines. From initial intake meetings to complex offer closures, I manage the full-cycle recruitment sprint with transparency and precision.
+                        </p>
+                        <p>
+                            With a strong foundational background in **Lead Generation and B2B Operations**, I approach recruitment as a strategic business-growth mechanism rather than a transactional process. I understand that the best engineers aren't just looking for jobs—they are looking for high-impact missions, and I know how to pitch those missions effectively.
+                        </p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-box">
+                                <div class="highlight-icon-wrapper blue-glow-icon">
+                                    <i class="fa-solid fa-brain"></i>
+                                </div>
+                                <div>
+                                    <h4>Tech Savy Recruiter</h4>
+                                    <p>Deep familiarity with tech stacks (Frontend, Backend, DevOps, Data Science) to conduct thorough pre-screens.</p>
+                                </div>
+                            </div>
+
+                            <div class="highlight-box">
+                                <div class="highlight-icon-wrapper purple-glow-icon">
+                                    <i class="fa-solid fa-comments"></i>
+                                </div>
+                                <div>
+                                    <h4>Stakeholder Alignment</h4>
+                                    <p>Trusted partner to hiring managers, aligning interview criteria and competency frameworks quickly.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-stats-container">
+                        <!-- Quick stats grid -->
+                        <div class="stat-card glass-card">
+                            <span class="stat-num gradient-text">25%</span>
+                            <span class="stat-label">Faster Time-To-Fill</span>
+                            <p class="stat-desc">Accelerated selection loops through active passive sourcing and pre-vetted developer grids.</p>
+                        </div>
+
+                        <div class="stat-card glass-card">
+                            <span class="stat-num gradient-text">90%+</span>
+                            <span class="stat-label">Offer Acceptance</span>
+                            <p class="stat-desc">Highly empathetic stakeholder negotiations and meticulous candidate feedback cycles.</p>
+                        </div>
+
+                        <div class="stat-card glass-card">
+                            <span class="stat-num gradient-text">500+</span>
+                            <span class="stat-label">B2B Leads Generated</span>
+                            <p class="stat-desc">Strong track record in market segmentation, targeted research, and outbound campaigns.</p>
+                        </div>
+
+                        <div class="stat-card glass-card">
+                            <span class="stat-num gradient-text">87%</span>
+                            <span class="stat-label">Client Retention Boost</span>
+                            <p class="stat-desc">Successfully designed feedback loops that led to massive client trust and repeat engagement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section (Timeline) -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Career Milestones</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Chronological record of high-velocity hiring, people operations, and customer growth operations.</p>
+                </div>
+
+                <!-- Custom Filter Tabs -->
+                <div class="timeline-filters">
+                    <button class="filter-btn active" data-filter="all">All Experiences</button>
+                    <button class="filter-btn" data-filter="talent">Talent Acquisition</button>
+                    <button class="filter-btn" data-filter="operations">Business & Ops</button>
+                </div>
+
+                <div class="timeline-wrapper">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item" data-category="talent">
+                        <div class="timeline-dot-wrapper">
+                            <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+                        </div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-badge-date">Feb 2026 - Present</span>
+                            <h3 class="job-title">Information Technology Recruiter</h3>
+                            <span class="company-name"><i class="fa-solid fa-building"></i> ExamRoom.AI &bull; Bengaluru, Karnataka (On-site)</span>
+                            
+                            <ul class="job-duties">
+                                <li>Managed full-cycle IT recruitment: job intake, sourcing, screening, panel evaluations, and complex offer negotiation for senior engineering roles.</li>
+                                <li>Built passive pipelines using **LinkedIn Recruiter Pro, Naukri Enterprise, and corporate ATS**, successfully reducing standard time-to-fill matrices by **25%**.</li>
+                                <li>Partnered with VP level stakeholders and engineering managers to establish rigorous technical competency scorecards.</li>
+                                <li>Coordinated cross-border, multi-timezone developer screens ensuring flawless candidate experience scores.</li>
+                                <li>Achieved a stellar **90%+ offer acceptance rate** through structured compensation consulting and expectation management.</li>
+                            </ul>
+                            
+                            <div class="job-tags">
+                                <span class="job-tag">Tech Recruiting</span>
+                                <span class="job-tag">Sourcing Sprints</span>
+                                <span class="job-tag">ATS Management</span>
+                                <span class="job-tag">Compensation Closing</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item" data-category="talent">
+                        <div class="timeline-dot-wrapper">
+                            <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                        </div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-badge-date">Aug 2025 - Feb 2026</span>
+                            <h3 class="job-title">Human Resources Intern</h3>
+                            <span class="company-name"><i class="fa-solid fa-building"></i> ExamRoom.AI &bull; Bengaluru (Remote)</span>
+                            
+                            <ul class="job-duties">
+                                <li>Sourced qualified candidates for technical profiles, optimizing sourcing filters across major boards.</li>
+                                <li>Coordinated background check systems, processed new-hire onboarding checklists, and maintained accurate candidate trackers.</li>
+                                <li>Drafted compliant corporate templates (job descriptions, standard offer sheets, employee newsletters).</li>
+                                <li>Learned organizational policy structures, compliance, and employee lifecycle management frameworks.</li>
+                            </ul>
+                            
+                            <div class="job-tags">
+                                <span class="job-tag">HR Operations</span>
+                                <span class="job-tag">Candidate Tracker</span>
+                                <span class="job-tag">Onboarding</span>
+                                <span class="job-tag">Compliance</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item" data-category="operations">
+                        <div class="timeline-dot-wrapper">
+                            <div class="timeline-dot"><i class="fa-solid fa-headset"></i></div>
+                        </div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-badge-date">Jun 2025 - Aug 2025</span>
+                            <h3 class="job-title">Customer Support Executive</h3>
+                            <span class="company-name"><i class="fa-solid fa-building"></i> Vyapar &bull; HSR Layout, Bengaluru</span>
+                            
+                            <ul class="job-duties">
+                                <li>Managed inbound and outbound product support calls for India's leading accounting platform for SMEs.</li>
+                                <li>Resolved complex client accounts query, improving overall customer satisfaction indices.</li>
+                                <li>Consolidated user feedback trends to collaborate directly with internal software development teams.</li>
+                            </ul>
+                            
+                            <div class="job-tags">
+                                <span class="job-tag">Product Support</span>
+                                <span class="job-tag">SME Focus</span>
+                                <span class="job-tag">Feedback Loops</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item" data-category="operations">
+                        <div class="timeline-dot-wrapper">
+                            <div class="timeline-dot"><i class="fa-solid fa-arrow-trend-up"></i></div>
+                        </div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-badge-date">Jan 2025 - Jun 2025</span>
+                            <h3 class="job-title">Lead Generation Executive</h3>
+                            <span class="company-name"><i class="fa-solid fa-building"></i> WorkIndia &bull; Bengaluru</span>
+                            
+                            <ul class="job-duties">
+                                <li>Pioneered cold outreach systems to capture **500+ pre-qualified B2B leads** within a single quarter.</li>
+                                <li>Exceeded monthly targets by **15-20%** via smart segmented prospect database mapping.</li>
+                                <li>Spearheaded outbound workflows, decreasing inbound prospect response times by **30%**.</li>
+                                <li>Onboarded and mentored junior lead associates, speeding up general team onboarding cycles.</li>
+                            </ul>
+                            
+                            <div class="job-tags">
+                                <span class="job-tag">Outbound Campaigns</span>
+                                <span class="job-tag">CRM Hygiene</span>
+                                <span class="job-tag">B2B Lead Sourcing</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 5 -->
+                    <div class="timeline-item" data-category="operations">
+                        <div class="timeline-dot-wrapper">
+                            <div class="timeline-dot"><i class="fa-solid fa-users-gear"></i></div>
+                        </div>
+                        <div class="timeline-card glass-card">
+                            <span class="timeline-badge-date">Jul 2024 - Jan 2025</span>
+                            <h3 class="job-title">Customer Support Executive</h3>
+                            <span class="company-name"><i class="fa-solid fa-building"></i> Shadowfax &bull; Bengaluru</span>
+                            
+                            <ul class="job-duties">
+                                <li>Maintained a outstanding **90% first-contact query resolution rate**, beating standard SLAs.</li>
+                                <li>Aided customer retention programs, yielding an **87% improvement in repeat engagements**.</li>
+                                <li>Redesigned escalated query pathways, cutting resolution latency by **30%**.</li>
+                            </ul>
+                            
+                            <div class="job-tags">
+                                <span class="job-tag">Client Retention</span>
+                                <span class="job-tag">Resolution Speed</span>
+                                <span class="job-tag">SLA Adherence</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recruiter's Toolkit Section (Interactive Sourcing & Pipeline Simulator) -->
+        <section id="toolkit" class="toolkit-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">The Recruiter's Toolkit</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Click through the interactive stages below to explore my technical sourcing philosophy and hiring pipeline execution.</p>
+                </div>
+
+                <div class="pipeline-simulator glass-card">
+                    <!-- Dashboard Tabs -->
+                    <div class="simulator-tabs">
+                        <button class="sim-tab active" id="btnSimSourcing" onclick="showPipelineStage('sourcing')">
+                            <span class="tab-num">01</span>
+                            <span class="tab-title"><i class="fa-solid fa-users-viewfinder"></i> Sourcing & Sprints</span>
+                        </button>
+                        <button class="sim-tab" id="btnSimScreening" onclick="showPipelineStage('screening')">
+                            <span class="tab-num">02</span>
+                            <span class="tab-title"><i class="fa-solid fa-filter"></i> Deep Screening</span>
+                        </button>
+                        <button class="sim-tab" id="btnSimCoordination" onclick="showPipelineStage('coordination')">
+                            <span class="tab-num">03</span>
+                            <span class="tab-title"><i class="fa-solid fa-calendar-days"></i> Coordination</span>
+                        </button>
+                        <button class="sim-tab" id="btnSimNegotiation" onclick="showPipelineStage('negotiation')">
+                            <span class="tab-num">04</span>
+                            <span class="tab-title"><i class="fa-solid fa-handshake"></i> Offer Closing</span>
+                        </button>
+                        <button class="sim-tab" id="btnSimOnboarding" onclick="showPipelineStage('onboarding')">
+                            <span class="tab-num">05</span>
+                            <span class="tab-title"><i class="fa-solid fa-circle-check"></i> Onboarding</span>
+                        </button>
+                    </div>
+
+                    <!-- Dashboard Content display box -->
+                    <div class="simulator-content-box" id="pipelineContentBox">
+                        <!-- Sourcing Phase Content -->
+                        <div class="pipeline-stage-pane active" id="pane-sourcing">
+                            <div class="pane-grid">
+                                <div class="pane-text">
+                                    <h3>Stage 01: Sourcing & Candidate Discovery</h3>
+                                    <p class="pane-description">
+                                        Finding high-performing engineers requires look past generic resume keywords. I employ a structured, metrics-driven approach to map candidate markets and build high-quality pipelines.
+                                    </p>
+                                    <div class="strategy-list">
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Boolean Sourcing Sprints:</strong> Custom semantic search queries designed for passive dev networks, GitHub pipelines, and regional talent grids.</span>
+                                        </div>
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Multi-channel Outreach:</strong> Leveraging LinkedIn Recruiter Pro, Naukri database systems, and warm candidate references.</span>
+                                        </div>
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Market Mapping:</strong> Proactively analyzing regional hiring freezes, industry layoffs, and technology trends to catch talent fast.</span>
+                                        </div>
+                                    </div>
+                                    <div class="pane-tagline">
+                                        <span class="pane-metric-tag"><i class="fa-solid fa-bolt"></i> Average Sourcing Velocity: 50+ Profiles/Week</span>
+                                    </div>
+                                </div>
+                                <div class="pane-visual">
+                                    <div class="mock-terminal">
+                                        <div class="terminal-header">
+                                            <span class="terminal-dot term-red"></span>
+                                            <span class="terminal-dot term-yellow"></span>
+                                            <span class="terminal-dot term-green"></span>
+                                            <span class="terminal-title">boolean_string_builder.sh</span>
+                                        </div>
+                                        <div class="terminal-body">
+                                            <p class="term-line cmd">run boolean-generator --role "Senior React Developer" --location "Bengaluru"</p>
+                                            <p class="term-line success">Sourcing string synthesized:</p>
+                                            <p class="term-line query">("React" OR "React.js" OR "ReactJS") AND ("TypeScript" OR "NextJS" OR "Redux") AND ("Senior" OR "Lead" OR "Staff") AND "Bengaluru" NOT ("Intern" OR "Junior")</p>
+                                            <p class="term-line info">Running query across LinkedIn, Naukri and GitHub...</p>
+                                            <p class="term-line success">&bull; Sourced 87 pre-validated profiles.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Screening Phase Content -->
+                        <div class="pipeline-stage-pane" id="pane-screening">
+                            <div class="pane-grid">
+                                <div class="pane-text">
+                                    <h3>Stage 02: Advanced Sourcing & Tech Screening</h3>
+                                    <p class="pane-description">
+                                        I pre-screen candidates to assess technical proficiency, salary alignment, culture compatibility, and availability, avoiding sending unqualified candidates to hiring managers.
+                                    </p>
+                                    <div class="strategy-list">
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Competency Mapping:</strong> Asking standard screening questions targeting system design, cloud orchestration, and programming patterns.</span>
+                                        </div>
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Salary Calibration:</strong> Assessing current salary, expected CTC, buyouts, and notice period constraints early in the call.</span>
+                                        </div>
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Cultural Alignment:</strong> Evaluating remote vs. on-site workspace choices, collaborative style, and motivation.</span>
+                                        </div>
+                                    </div>
+                                    <div class="pane-tagline">
+                                        <span class="pane-metric-tag"><i class="fa-solid fa-gauge"></i> Pre-Screen Pass Rate: ~80% Screen-to-Interview Match</span>
+                                    </div>
+                                </div>
+                                <div class="pane-visual">
+                                    <div class="screening-card">
+                                        <div class="sc-header">
+                                            <span class="candidate-avatar">JD</span>
+                                            <div>
+                                                <h4>Dev Candidate Pre-Screen</h4>
+                                                <span class="sc-sub">Backend Developer Candidate</span>
+                                            </div>
+                                        </div>
+                                        <div class="sc-stats">
+                                            <div class="sc-stat">
+                                                <span class="stat-lbl">System Architecture</span>
+                                                <div class="stat-bar"><div class="bar-fill" style="width: 85%;"></div></div>
+                                            </div>
+                                            <div class="sc-stat">
+                                                <span class="stat-lbl">Java/Spring Boot</span>
+                                                <div class="stat-bar"><div class="bar-fill" style="width: 90%;"></div></div>
+                                            </div>
+                                            <div class="sc-stat">
+                                                <span class="stat-lbl">Microservices</span>
+                                                <div class="stat-bar"><div class="bar-fill" style="width: 80%;"></div></div>
+                                            </div>
+                                        </div>
+                                        <div class="sc-verdict green-bg-tag">
+                                            <i class="fa-solid fa-circle-check"></i> RECOMMENDED FOR PANEL ROUND
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Coordination Phase Content -->
+                        <div class="pipeline-stage-pane" id="pane-coordination">
+                            <div class="pane-grid">
+                                <div class="pane-text">
+                                    <h3>Stage 03: Seamless Panel Coordination</h3>
+                                    <p class="pane-description">
+                                        Coordinating interviews across multiple calendars requires precision. I manage communication and timezone logistics so candidates and hiring teams can focus on the technical assessment.
+                                    </p>
+                                    <div class="strategy-list">
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Timezone Operations:</strong> Easily scheduling technical rounds across US, EMEA, and APAC time offsets.</span>
+                                        </div>
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Preparation Sprints:</strong> Sending pre-interview briefs to candidates, helping reduce last-minute cancellations and no-shows.</span>
+                                        </div>
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Feedback Loops:</strong> Assuring hiring managers log scorecard reviews within 2 hours of interview completion.</span>
+                                        </div>
+                                    </div>
+                                    <div class="pane-tagline">
+                                        <span class="pane-metric-tag"><i class="fa-solid fa-chart-line"></i> Interview Attendance: 98% Flawless Scheduling</span>
+                                    </div>
+                                </div>
+                                <div class="pane-visual">
+                                    <div class="cal-widget">
+                                        <div class="cal-title"><i class="fa-solid fa-calendar-day"></i> Recruiter Calendar Schedulers</div>
+                                        <div class="cal-sessions">
+                                            <div class="session-slot scheduled">
+                                                <div class="slot-time">11:00 AM IST</div>
+                                                <div class="slot-info">
+                                                    <strong>System Design Interview</strong>
+                                                    <span>ExamRoom Panel x Candidate Abhi (L5 Dev)</span>
+                                                </div>
+                                            </div>
+                                            <div class="session-slot completed">
+                                                <div class="slot-time">02:30 PM IST</div>
+                                                <div class="slot-info">
+                                                    <strong>React Technical Deep Dive</strong>
+                                                    <span>Engineering Lead x Candidate Neha (L3 Dev)</span>
+                                                </div>
+                                            </div>
+                                            <div class="session-slot upcoming">
+                                                <div class="slot-time">05:00 PM IST</div>
+                                                <div class="slot-info">
+                                                    <strong>Compensation Discussion</strong>
+                                                    <span>TA Abhay x Senior SRE Lead</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Offer Negotiation Phase Content -->
+                        <div class="pipeline-stage-pane" id="pane-negotiation">
+                            <div class="pane-grid">
+                                <div class="pane-text">
+                                    <h3>Stage 04: Compensation Structuring & Closing</h3>
+                                    <p class="pane-description">
+                                        Closing a role is a collaborative process. By setting expectations early on, I structure compensation frameworks that satisfy both the candidate and organizational budgets.
+                                    </p>
+                                    <div class="strategy-list">
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Early Expectation Setting:</strong> Uncovering actual buyout expectations, competitor counter-offers, and joining timelines during the initial screen.</span>
+                                        </div>
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Empathetic Consultation:</strong> Explaining ESOPs, variables, team culture, and career trajectory alongside salary metrics.</span>
+                                        </div>
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Win-Win Results:</strong> Structuring attractive, realistic offers to maintain a low offer rejection rate.</span>
+                                        </div>
+                                    </div>
+                                    <div class="pane-tagline">
+                                        <span class="pane-metric-tag"><i class="fa-solid fa-star"></i> Offer Acceptance Rate: 90%+ Standard</span>
+                                    </div>
+                                </div>
+                                <div class="pane-visual">
+                                    <div class="offer-calc">
+                                        <div class="calc-header">
+                                            <span>Compensation Structuring Calculator</span>
+                                        </div>
+                                        <div class="calc-group">
+                                            <label>Fixed Base Component (CTC)</label>
+                                            <div class="calc-slider-box">
+                                                <input type="range" class="calc-slider" min="15" max="45" value="28" disabled>
+                                                <span>28 LPA</span>
+                                            </div>
+                                        </div>
+                                        <div class="calc-group">
+                                            <label>Variable / Retention Accrual</label>
+                                            <div class="calc-slider-box">
+                                                <input type="range" class="calc-slider" min="0" max="15" value="10" disabled>
+                                                <span>10% Base</span>
+                                            </div>
+                                        </div>
+                                        <div class="calc-output">
+                                            <div class="o-lbl">Estimated Acceptance Probability</div>
+                                            <div class="o-val text-green">94% High Confidence</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Onboarding Phase Content -->
+                        <div class="pipeline-stage-pane" id="pane-onboarding">
+                            <div class="pane-grid">
+                                <div class="pane-text">
+                                    <h3>Stage 05: Pre-Onboarding & Induction</h3>
+                                    <p class="pane-description">
+                                        The recruiter's role continues after the offer is signed. I support candidates during their notice periods, helping to reduce candidate dropout rates before day one.
+                                    </p>
+                                    <div class="strategy-list">
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Notice Period Engagement:</strong> Keeping candidates updated with informal check-ins, product newsletters, and team introductions.</span>
+                                        </div>
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Documentation Tracking:</strong> Coordinating background checks, educational reviews, and reference checks.</span>
+                                        </div>
+                                        <div class="strategy-item">
+                                            <i class="fa-solid fa-square-check checked-bullet"></i>
+                                            <span><strong>Seamless Joining:</strong> Transitioning new hires to internal HR and direct engineering team buddies on day one.</span>
+                                        </div>
+                                    </div>
+                                    <div class="pane-tagline">
+                                        <span class="pane-metric-tag"><i class="fa-solid fa-heart"></i> Candidate Drop-Out Rate: Under 5%</span>
+                                    </div>
+                                </div>
+                                <div class="pane-visual">
+                                    <div class="onboard-checklist">
+                                        <div class="ob-title"><i class="fa-solid fa-clipboard-list"></i> Onboarding Roadmap</div>
+                                        <div class="ob-list">
+                                            <div class="ob-item checked"><i class="fa-regular fa-square-check"></i> <span>Offer Letter Executed</span></div>
+                                            <div class="ob-item checked"><i class="fa-regular fa-square-check"></i> <span>BGC Documentation Sourced</span></div>
+                                            <div class="ob-item checked"><i class="fa-regular fa-square-check"></i> <span>First Day Gear Assigned</span></div>
+                                            <div class="ob-item pending"><i class="fa-regular fa-square"></i> <span>Day 1 Team Induction</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Competencies Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Core Competencies</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Sourcing channels, HR tools, and behavioral matrices that power my recruiting process.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Sourcing & Sprints Card -->
+                    <div class="skills-card glass-card">
+                        <div class="card-icon blue-text"><i class="fa-solid fa-people-arrows"></i></div>
+                        <h3>Technical Sourcing</h3>
+                        <p>Boolean search engineering, LinkedIn Recruiter Pro, Naukri database systems, GitHub mining, and building passive pipelines for software engineering, data science, and DevOps domains.</p>
+                        <div class="skill-labels">
+                            <span>LinkedIn Recruiter</span>
+                            <span>Naukri Enterprise</span>
+                            <span>GitHub Sourcing</span>
+                        </div>
+                    </div>
+
+                    <!-- Stakeholder Management Card -->
+                    <div class="skills-card glass-card">
+                        <div class="card-icon purple-text"><i class="fa-solid fa-handshake-angle"></i></div>
+                        <h3>Stakeholder Advisory</h3>
+                        <p>Collaborating directly with engineering leads and product directors to calibrate job criteria, define technical requirements, and advise on talent market availability.</p>
+                        <div class="skill-labels">
+                            <span>Job Intake</span>
+                            <span>Market Intelligence</span>
+                            <span>SLA Management</span>
+                        </div>
+                    </div>
+
+                    <!-- Offer Negotiation Card -->
+                    <div class="skills-card glass-card">
+                        <div class="card-icon green-text"><i class="fa-solid fa-piggy-bank"></i></div>
+                        <h3>Offer Management</h3>
+                        <p>Meticulous compensation calibration, negotiating complex offers, analyzing counter-offers, explaining non-monetary perks, and managing joining timelines.</p>
+                        <div class="skill-labels">
+                            <span>Expectation Alignment</span>
+                            <span>CTC Structuring</span>
+                            <span>Counter-Offer Advisory</span>
+                        </div>
+                    </div>
+
+                    <!-- Operations & HR Systems Card -->
+                    <div class="skills-card glass-card">
+                        <div class="card-icon orange-text"><i class="fa-solid fa-sliders"></i></div>
+                        <h3>ATS & Recruitment Systems</h3>
+                        <p>Tracking candidates using industry ATS databases, maintaining reporting dashboards, and tracking key metrics (Time-to-Fill, Offer Acceptance, Channel ROI).</p>
+                        <div class="skill-labels">
+                            <span>ATS Tracking</span>
+                            <span>HRIS Systems</span>
+                            <span>Pipeline Reporting</span>
+                        </div>
+                    </div>
+
+                    <!-- B2B Outreach Card -->
+                    <div class="skills-card glass-card">
+                        <div class="card-icon teal-text"><i class="fa-solid fa-envelope-open-text"></i></div>
+                        <h3>Outbound & Lead Generation</h3>
+                        <p>Segmenting addressable candidate markets, designing targeted outbound sequences, CRM management, and executing high-response candidate engagement campaigns.</p>
+                        <div class="skill-labels">
+                            <span>Cold Sourcing</span>
+                            <span>Outreach Campaigns</span>
+                            <span>CRM Sprints</span>
+                        </div>
+                    </div>
+
+                    <!-- Communication Card -->
+                    <div class="skills-card glass-card">
+                        <div class="card-icon red-text"><i class="fa-solid fa-comments"></i></div>
+                        <h3>Professional Communication</h3>
+                        <p>Managing the full-cycle candidate experience with empathetic communication, clear post-interview feedback, and helpful pre-onboarding coordination.</p>
+                        <div class="skill-labels">
+                            <span>Active Listening</span>
+                            <span>Empathy</span>
+                            <span>Brand Representation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Languages Section -->
+        <section id="education" class="edu-lang-section scroll-reveal">
+            <div class="section-container edu-lang-grid">
+                <!-- Education Area -->
+                <div class="edu-column">
+                    <div class="section-header-left">
+                        <h2 class="section-title">Education</h2>
+                        <div class="section-divider-left"></div>
+                    </div>
+                    <div class="edu-card glass-card">
+                        <div class="edu-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                        <div class="edu-info">
+                            <span class="edu-duration">2021 - 2024</span>
+                            <h3>Bachelor of Business Administration (BBA)</h3>
+                            <p class="edu-college">Sacred Heart Degree College, Sitapur</p>
+                            <p class="edu-details"><i class="fa-solid fa-location-dot"></i> Sitapur, Uttar Pradesh, India</p>
+                            <p class="edu-summary">Studied business management, organizational behavior, marketing strategy, and human resource management principles.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages Area -->
+                <div class="lang-column">
+                    <div class="section-header-left">
+                        <h2 class="section-title">Languages</h2>
+                        <div class="section-divider-left"></div>
+                    </div>
+                    <div class="lang-card glass-card">
+                        <div class="lang-item">
+                            <div class="lang-name-row">
+                                <strong>Hindi</strong>
+                                <span>Native / Bilingual</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-bar glow-indigo" style="width: 100%;"></div></div>
+                        </div>
+
+                        <div class="lang-item">
+                            <div class="lang-name-row">
+                                <strong>English</strong>
+                                <span>Professional Working</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-bar glow-purple" style="width: 90%;"></div></div>
+                        </div>
+
+                        <div class="lang-item">
+                            <div class="lang-name-row">
+                                <strong>Kannada</strong>
+                                <span>Limited Working</span>
+                            </div>
+                            <div class="progress-track"><div class="progress-bar glow-emerald" style="width: 40%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Let's Connect</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Looking to scale your technical team or discuss recruitment strategy? Reach out below!</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Details Column -->
+                    <div class="contact-details glass-card">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out directly through email, phone, or LinkedIn. I am always happy to discuss technical talent trends, compensation benchmarks, or new career opportunities.</p>
+                        
+                        <div class="contact-links-list">
+                            <a href="mailto:abhaypanday1573@gmail.com" class="contact-item-link" id="contactEmail">
+                                <div class="c-icon-wrap"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span class="c-lbl">Email Me</span>
+                                    <span class="c-val">abhaypanday1573@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <a href="tel:+919696425928" class="contact-item-link" id="contactPhone">
+                                <div class="c-icon-wrap"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <span class="c-lbl">Call / WhatsApp</span>
+                                    <span class="c-val">+91 9696425928</span>
+                                </div>
+                            </a>
+
+                            <a href="https://linkedin.com/in/abhay-panday-394842238" target="_blank" class="contact-item-link" id="contactLinkedIn">
+                                <div class="c-icon-wrap"><i class="fa-brands fa-linkedin-in"></i></div>
+                                <div>
+                                    <span class="c-lbl">LinkedIn Profile</span>
+                                    <span class="c-val">linkedin.com/in/abhay-panday-394842238</span>
+                                </div>
+                            </a>
+
+                            <div class="contact-item-link">
+                                <div class="c-icon-wrap"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <div>
+                                    <span class="c-lbl">Location Base</span>
+                                    <span class="c-val">Bengaluru, Karnataka, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Short CTA -->
+                        <div class="sourcing-urgency">
+                            <i class="fa-solid fa-circle-exclamation blink-fast"></i>
+                            <span>Currently accepting full-time recruitment and talent operations briefs.</span>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Column -->
+                    <div class="contact-form-card glass-card">
+                        <h3>Drop Me a Message</h3>
+                        <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label for="frmName">Full Name</label>
+                                    <input type="text" id="frmName" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="frmEmail">Email Address</label>
+                                    <input type="email" id="frmEmail" name="email" placeholder="john@company.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="frmSubject">Subject</label>
+                                <input type="text" id="frmSubject" name="subject" placeholder="Recruitment Collaboration" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="frmMessage">Message</label>
+                                <textarea id="frmMessage" name="message" rows="5" placeholder="Let me know how I can help you scale your team..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="btnSubmitForm">
+                                <i class="fa-solid fa-paper-plane"></i> Send Secure Message
+                            </button>
+                        </form>
+                        <div class="form-success-alert" id="formSuccessAlert">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <h4>Message Sent Successfully!</h4>
+                                <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Page Footer -->
+    <footer class="footer-wrap">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="f-logo">&lt;AP/&gt; Abhay Panday</span>
+                <p>IT Recruiter specialized in sourcing, screening, and onboarding top-tier engineering talent.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#toolkit">Recruiter's Toolkit</a>
+                <a href="#skills">Skills</a>
+            </div>
+            <div class="footer-socials">
+                <h4>Social Grid</h4>
+                <div class="f-social-icons">
+                    <a href="https://linkedin.com/in/abhay-panday-394842238" target="_blank" aria-label="Abhay's LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="mailto:abhaypanday1573@gmail.com" aria-label="Email Abhay directly"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:+919696425928" aria-label="Call Abhay directly"><i class="fa-solid fa-phone"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Abhay Panday. All rights reserved. Made for GitHub Pages hosting.</p>
+            <a href="#hero" class="btn-back-to-top" aria-label="Scroll back to top of page"><i class="fa-solid fa-arrow-up-long"></i> Top</a>
+        </div>
+    </footer>
+
+    <!-- Core Interactions Script -->
+    <script src="index.js"></script>
+</body>
+</html>
